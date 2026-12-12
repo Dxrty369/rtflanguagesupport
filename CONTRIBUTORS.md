@@ -10,6 +10,7 @@ If you have contributed corrections or added translations, your name (or preferr
 ## Contributors List
 - @hikedev - English (`en`), German (`de`)
 - @themangomago - English (`en`), German (`de`)
+- @Dxrty369 - Ukrainian (`uk`)
 
 
 ---
